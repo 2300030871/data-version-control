@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ## Data Version Control With Storage Efficiency Across Large Artefacts
 
 A working full-stack system with **two storage engines running side by
@@ -146,3 +147,6 @@ Frontend runs at `http://localhost:5173`, talking to the backend via
 - Optional: swap `chunk_store/` for an S3/MinIO backend behind the same
   `_write_chunk_if_new` / chunk-read interface — the rest of the system
   wouldn't need to change.
+=======
+# data-version-control
+>>>>>>> f2cfcf2e8f6c64ce70669fd2d0edddc1f81e0a71
